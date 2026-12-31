@@ -7,7 +7,7 @@ struct DisplaysView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
-                Toggle(isOn: Binding(get: { model.config.sameOnAllDisplays }, set: setSame)) {
+                Toggle(isOn: Binding(get: { model.config.sameOnAllDisplays }, set: { setSame($0) })) {
                     Text("Same wallpaper on all displays")
                     Text("Displays that show the same video share one decoder")
                 }
