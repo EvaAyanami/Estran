@@ -1,0 +1,121 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+		B10D8387FA760D2A5B1B7E0B = {isa = PBXBuildFile; productRef = 32C49C0981381261EBE97840; };
+		32C49C0981381261EBE97840 = {isa = XCSwiftPackageProductDependency; package = A46A1BCE0B67C45BEC8F435B; productName = EstranCore; };
+		046508270DA62899F1FE3028 = {isa = PBXBuildFile; productRef = 249ADB1BC240D940324C12A3; };
+		249ADB1BC240D940324C12A3 = {isa = XCSwiftPackageProductDependency; package = A46A1BCE0B67C45BEC8F435B; productName = EstranRender; };
+		D695B604250B885B70353153 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Estran.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CAD28612D7D3A1897AFBB26E = {isa = PBXFileSystemSynchronizedRootGroup; name = Estran; path = ../Sources/Estran; sourceTree = "<group>"; };
+		B32DB7CEDF201BDFAFAEE6CB = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A019C15FDA90730BB53560E3 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (B10D8387FA760D2A5B1B7E0B, 046508270DA62899F1FE3028, ); runOnlyForDeploymentPostprocessing = 0; };
+		83C38285A3CF81F59D572B15 = {isa = PBXShellScriptBuildPhase; alwaysOutOfDate = 1; buildActionMask = 2147483647; files = (); inputPaths = (); outputPaths = (); name = "Copy resources"; runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/bash; shellScript = "\"$SRCROOT/../Scripts/copy-resources.sh\" \"$TARGET_BUILD_DIR/$WRAPPER_NAME\" Estran\nmkdir -p \"$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers\"\nditto \"$BUILD_DIR/$CONFIGURATION/Studio/Estran.app\" \"$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers/Estran.app\"\n"; };
+		00591233537CDD46D5F331D2 = {isa = PBXNativeTarget; buildConfigurationList = 79F0FFAA0447E919E3848A98; buildPhases = (B32DB7CEDF201BDFAFAEE6CB, A019C15FDA90730BB53560E3, 83C38285A3CF81F59D572B15, ); buildRules = (); dependencies = (2254342BECCEAFBD04538E0A, ); fileSystemSynchronizedGroups = (CAD28612D7D3A1897AFBB26E, ); name = Estran; packageProductDependencies = (32C49C0981381261EBE97840, 249ADB1BC240D940324C12A3, ); productName = Estran; productReference = D695B604250B885B70353153; productType = "com.apple.product-type.application"; };
+		28BE6FFE21AC97BD6D3E0C09 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = Estran;
+				PRODUCT_BUNDLE_IDENTIFIER = app.estran.Estran;
+				INFOPLIST_FILE = "../Resources/Estran-Info.plist";
+			};
+			name = Debug;
+		};
+		B05BEA003EE9BB1926C5090C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = Estran;
+				PRODUCT_BUNDLE_IDENTIFIER = app.estran.Estran;
+				INFOPLIST_FILE = "../Resources/Estran-Info.plist";
+			};
+			name = Release;
+		};
+		79F0FFAA0447E919E3848A98 = {isa = XCConfigurationList; buildConfigurations = (28BE6FFE21AC97BD6D3E0C09, B05BEA003EE9BB1926C5090C, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		6B2D5EE9E73CF6E7081FBF4A = {isa = PBXBuildFile; productRef = B0ABE7BB25B89F70874AB8BA; };
+		B0ABE7BB25B89F70874AB8BA = {isa = XCSwiftPackageProductDependency; package = A46A1BCE0B67C45BEC8F435B; productName = EstranCore; };
+		13A27637C55EC8273CD3E4A3 = {isa = PBXBuildFile; productRef = AEAF926FEBB4D0B2A7CD5943; };
+		AEAF926FEBB4D0B2A7CD5943 = {isa = XCSwiftPackageProductDependency; package = A46A1BCE0B67C45BEC8F435B; productName = EstranRender; };
+		1A9389D258003A68092D9C83 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Estran.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6CA60DE755FBF3ECAC094BE6 = {isa = PBXFileSystemSynchronizedRootGroup; name = EstranStudio; path = ../Sources/EstranStudio; sourceTree = "<group>"; };
+		4B8E6CF31E19F3859F2F1F6C = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A4768C066868E2F656AC15E1 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (6B2D5EE9E73CF6E7081FBF4A, 13A27637C55EC8273CD3E4A3, ); runOnlyForDeploymentPostprocessing = 0; };
+		5C0D863B0DE72C01BF301024 = {isa = PBXShellScriptBuildPhase; alwaysOutOfDate = 1; buildActionMask = 2147483647; files = (); inputPaths = (); outputPaths = (); name = "Copy resources"; runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/bash; shellScript = "\"$SRCROOT/../Scripts/copy-resources.sh\" \"$TARGET_BUILD_DIR/$WRAPPER_NAME\" EstranStudio\n"; };
+		609855A0DC07B03E960D8A14 = {isa = PBXNativeTarget; buildConfigurationList = C531340BD8F35220B7B8C1C6; buildPhases = (4B8E6CF31E19F3859F2F1F6C, A4768C066868E2F656AC15E1, 5C0D863B0DE72C01BF301024, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (6CA60DE755FBF3ECAC094BE6, ); name = EstranStudio; packageProductDependencies = (B0ABE7BB25B89F70874AB8BA, AEAF926FEBB4D0B2A7CD5943, ); productName = EstranStudio; productReference = 1A9389D258003A68092D9C83; productType = "com.apple.product-type.application"; };
+		4F0337951753DE5C8613D101 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = Estran;
+				EXECUTABLE_NAME = EstranStudio;
+				PRODUCT_MODULE_NAME = EstranStudio;
+				PRODUCT_BUNDLE_IDENTIFIER = app.estran.Estran.Studio;
+				INFOPLIST_FILE = "../Resources/EstranStudio-Info.plist";
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)/Studio";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		FA55B60202E4D69D44B49012 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = Estran;
+				EXECUTABLE_NAME = EstranStudio;
+				PRODUCT_MODULE_NAME = EstranStudio;
+				PRODUCT_BUNDLE_IDENTIFIER = app.estran.Estran.Studio;
+				INFOPLIST_FILE = "../Resources/EstranStudio-Info.plist";
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)/Studio";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		C531340BD8F35220B7B8C1C6 = {isa = XCConfigurationList; buildConfigurations = (4F0337951753DE5C8613D101, FA55B60202E4D69D44B49012, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		431387EB7262E1CFC79B125E = {isa = PBXContainerItemProxy; containerPortal = 46F86FAA6BBF9AC94A7E4595; proxyType = 1; remoteGlobalIDString = 609855A0DC07B03E960D8A14; remoteInfo = EstranStudio; };
+		2254342BECCEAFBD04538E0A = {isa = PBXTargetDependency; target = 609855A0DC07B03E960D8A14; targetProxy = 431387EB7262E1CFC79B125E; };
+		A46A1BCE0B67C45BEC8F435B = {isa = XCLocalSwiftPackageReference; relativePath = ..; };
+		86024CAD1E83101D97359D73 = {isa = PBXGroup; children = (D695B604250B885B70353153, 1A9389D258003A68092D9C83, ); name = Products; sourceTree = "<group>"; };
+		FAD58DE7366495DB4650CFEF = {isa = PBXGroup; children = (CAD28612D7D3A1897AFBB26E, 6CA60DE755FBF3ECAC094BE6, 86024CAD1E83101D97359D73, ); sourceTree = "<group>"; };
+		EB0FF6F03B2FDB4230DB80A3 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				DEAD_CODE_STRIPPING = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ONLY_ACTIVE_ARCH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			};
+			name = Debug;
+		};
+		DD03B47076F65C45E3BD522C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				DEAD_CODE_STRIPPING = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			};
+			name = Release;
+		};
+		9873F885523C5B8D7C91F5AE = {isa = XCConfigurationList; buildConfigurations = (EB0FF6F03B2FDB4230DB80A3, DD03B47076F65C45E3BD522C, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		46F86FAA6BBF9AC94A7E4595 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2600; }; buildConfigurationList = 9873F885523C5B8D7C91F5AE; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, fr, de, es, it, "pt-BR", ja, "zh-Hans", Base, ); mainGroup = FAD58DE7366495DB4650CFEF; packageReferences = (A46A1BCE0B67C45BEC8F435B, ); productRefGroup = 86024CAD1E83101D97359D73; projectDirPath = ""; projectRoot = ""; targets = (00591233537CDD46D5F331D2, 609855A0DC07B03E960D8A14, ); };
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}

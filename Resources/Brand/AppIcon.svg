@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <clipPath id="tile"><rect x="100" y="100" width="824" height="824" rx="186"/></clipPath>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B3440"/><stop offset="1" stop-color="#17606A"/></linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9BE95"/><stop offset="1" stop-color="#EAD6B4"/></linearGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path d="M100 508 C238 588 372 566 504 498 S776 400 924 472 V100 H100 Z" fill="url(#sea)"/>
+    <path d="M100 506 C238 586 372 564 504 496 S776 398 924 470 V618 C776 546 636 576 504 644 S238 734 100 654 Z" fill="#4E9A99"/>
+    <path d="M100 652 C238 732 372 710 504 642 S776 544 924 616 V656 C776 584 636 614 504 682 S238 772 100 692 Z" fill="#F7F2E7"/>
+    <path d="M100 690 C238 770 372 748 504 680 S776 582 924 654 V714 C776 642 636 672 504 740 S238 830 100 750 Z" fill="#B99A6E"/>
+    <path d="M100 748 C238 828 372 806 504 738 S776 640 924 712 V924 H100 Z" fill="url(#sand)"/>
+  </g>
+</svg>

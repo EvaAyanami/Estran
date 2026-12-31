@@ -1,0 +1,40 @@
+name: Signaler un problème
+description: Un fond qui ne s'affiche pas, ne s'arrête pas, consomme trop, ou autre
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Que se passe-t-il ?
+      description: Ce que vous voyez, et ce que vous attendiez.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Comment le reproduire
+      placeholder: |
+        1. Choisir une vidéo comme fond
+        2. Brancher un deuxième écran
+        3. …
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type de fond
+      options: [Vidéo, GIF ou animation, Page web, Scène Metal, Image fixe, Sans rapport avec un fond]
+  - type: input
+    id: system
+    attributes:
+      label: Mac et version de macOS
+      placeholder: MacBook Air M2, macOS 26.1, deux écrans
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version d'Estran
+      placeholder: 0.1.0
+    validations:
+      required: true

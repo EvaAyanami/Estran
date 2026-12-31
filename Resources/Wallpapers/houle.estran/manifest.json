@@ -1,0 +1,8 @@
+{
+  "name": "Houle",
+  "kind": "generative",
+  "entry": "shader.metal",
+  "author": "Estran",
+  "category": "minimal",
+  "interactive": false
+}

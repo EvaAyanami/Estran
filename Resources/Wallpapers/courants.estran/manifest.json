@@ -1,0 +1,8 @@
+{
+  "name": "Courants",
+  "kind": "web",
+  "entry": "index.html",
+  "author": "Estran",
+  "category": "abstract",
+  "interactive": true
+}

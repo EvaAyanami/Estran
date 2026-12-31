@@ -1,0 +1,8 @@
+{
+  "name": "Aurore",
+  "kind": "generative",
+  "entry": "shader.metal",
+  "author": "Estran",
+  "category": "nature",
+  "interactive": false
+}

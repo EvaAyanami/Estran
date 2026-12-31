@@ -1,0 +1,8 @@
+{
+  "name": "Isobathes",
+  "kind": "generative",
+  "entry": "shader.metal",
+  "author": "Estran",
+  "category": "technology",
+  "interactive": true
+}

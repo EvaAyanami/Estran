@@ -1,0 +1,8 @@
+{
+  "name": "Encre",
+  "kind": "generative",
+  "entry": "shader.metal",
+  "author": "Estran",
+  "category": "abstract",
+  "interactive": true
+}

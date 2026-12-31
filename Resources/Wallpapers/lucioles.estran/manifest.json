@@ -1,0 +1,8 @@
+{
+  "name": "Lucioles",
+  "kind": "generative",
+  "entry": "shader.metal",
+  "author": "Estran",
+  "category": "nature",
+  "interactive": true
+}
