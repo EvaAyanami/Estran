@@ -36,7 +36,21 @@ Le processeur est exprimé en pourcentage d'un cœur. Les mesures se refont avec
 
 ## Installer
 
-Il n'y a pas encore de version à télécharger : Estran se compile sur votre Mac. Les Command Line Tools d'Apple avec Swift 6 suffisent (`xcode-select --install`).
+Téléchargez le DMG de la [dernière version](https://github.com/EvaAyanami/Estran/releases/latest) et glissez Estran dans Applications.
+
+L'app n'est pas notariée par Apple, donc macOS la bloque à la première ouverture. Allez alors dans Réglages Système › Confidentialité et sécurité, puis cliquez sur « Ouvrir quand même ».
+
+Au premier lancement, trois étapes : la langue, un premier fond, le profil d'énergie. Ensuite, Estran reste dans la barre des menus.
+
+| Raccourci | Action |
+|---|---|
+| ⌃⌥⌘P | Mettre en pause ou reprendre |
+| ⌃⌥⌘N | Fond suivant, parmi les favoris s'il y en a au moins deux |
+| ⌃⌥⌘L | Ouvrir Estran |
+
+## Compiler
+
+Les Command Line Tools d'Apple avec Swift 6 suffisent (`xcode-select --install`).
 
 ```bash
 git clone https://github.com/EvaAyanami/Estran.git && cd Estran
@@ -47,14 +61,6 @@ Scripts/build.sh && cp -R build/Estran.app /Applications/
 ```
 
 L'app obtenue n'est signée que pour ce Mac. Pour la distribuer à d'autres, voir [Signer et notariser](docs/RELEASE.md#signer-et-notariser).
-
-Au premier lancement, trois étapes : la langue, un premier fond, le profil d'énergie. Ensuite, Estran reste dans la barre des menus.
-
-| Raccourci | Action |
-|---|---|
-| ⌃⌥⌘P | Mettre en pause ou reprendre |
-| ⌃⌥⌘N | Fond suivant, parmi les favoris s'il y en a au moins deux |
-| ⌃⌥⌘L | Ouvrir Estran |
 
 ## En savoir plus
 
